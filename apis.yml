@@ -1,0 +1,29 @@
+aid: agentplanners-com
+name: Agent Planners
+description: 'Agent Planners is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/agentplanners-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-20'
+modified: '2026-12-20'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://agentplanners.com/
+- type: Documentation
+  url: https://www.agentplanners.com/docs
+x-submission-notes: 'Agent Planners is an AI marketing agent with a remote MCP server (Streamable HTTP,
+  OAuth or API key) at https://www.agentplanners.com/api/mcp and a REST API, usable from Claude, Cursor,
+  Codex and ChatGPT. MCP overview: https://www.agentplanners.com/mcp . Contact: hi@agentplanners'
+x-submission-probe: 2026-12-20 root 200, invented path 404, docs 200
